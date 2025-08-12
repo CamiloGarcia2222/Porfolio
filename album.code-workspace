@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../album"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "album",
+		"liveServer.settings.port": 5501
+	}
+}
